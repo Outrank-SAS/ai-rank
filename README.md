@@ -16,7 +16,7 @@ Think of it as *share of shelf* for AI answers: when a buyer asks "what's the be
 ## Quick start
 
 ```sh
-git clone https://github.com/<owner>/ai-rank && cd ai-rank
+git clone https://github.com/Outrank-SAS/ai-rank && cd ai-rank
 npx seoforagent init        # creates and saves one key (activate it from $10, about 500 answers)
 python3 airank.py run --prompts examples/crm-prompts.txt --repeat 3 --out runs/crm   # 6 prompts x 3 engines x 3 = 54 answers, about $1.08
 python3 airank.py report --run runs/crm --brand Attio --domain attio.com \
@@ -28,7 +28,7 @@ The report is saved to `runs/crm/report.md` (and `report.json`).
 ### As a Claude Code skill
 
 ```sh
-git clone https://github.com/<owner>/ai-rank ~/.claude/skills/ai-rank
+git clone https://github.com/Outrank-SAS/ai-rank ~/.claude/skills/ai-rank
 ```
 
 Then ask Claude: *"Does ChatGPT recommend us? We're Attio, a CRM for startups."* It writes the buyer questions, runs them and explains the report.
